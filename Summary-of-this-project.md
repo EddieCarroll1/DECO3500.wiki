@@ -1,1 +1,1 @@
-### sss
+Nowadays obesity has become a problem for many people. Based on the research and user testing, we found that the majority of users were not only dissatisfied with their body but also failed to stick with the food tracking application. So that we use the tangible device to help users perform the task better. In this way, the interaction with the tangible device could make the process more playful and attract users, and this device could accompany users all the time. 
