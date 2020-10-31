@@ -13,7 +13,7 @@ According to Schneider, Jermann, Zufferey, and Dillenbourg (2010), the tangible 
 
 Moreover, if we make an application on the phone, we have designed too many features that may be too complex for users to use. Too many features will make users reluctant to use them. Thus, in the tangible device, we will make the user's experience more simple, so that users can be more willing to use it and effectively help them adjust their eating habits and lose weight.
 
-Insights## 
+## Insights
 
 Based on the research and user testing, we found that the majority of users were not only dissatisfied with their bodies, but also failed to stick with the food tracking application, so that we use the tangible device to help users perform the task better. In this way, the interaction with the tangible device could make the process more playful and attract users, and this device could accompany users all the time. 
 
