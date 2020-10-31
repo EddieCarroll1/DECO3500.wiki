@@ -9,7 +9,7 @@ Paper Prototype Video: https://www.youtube.com/watch?v=HlmeSgZJlKs&t=20s
 Health is essential to human beings, especially in today's society with lots of pressure and bad habits. However, many people are overweight, which is a big threat to people’s health. Based on the research and user testing, we also found that the majority of users were not only dissatisfied with their bodies but also failed to stick with the food tracking application. To help obese people perform the task better, our team is going to design a tangible and portable device to attract and accompany them in a playful way.
 
 ## Concept
-![Imgur](https://imgur.com/KMFjV73)
+![Imgur](https://imgur.com/VHTieJr)
 After the first-round testing, we changed our initial design. What we are going to create this time is a physical device that could perform as a company and give reminders on users’ eating behavior. 
 
 This device is designed as a smart robot with a dog appearance.
