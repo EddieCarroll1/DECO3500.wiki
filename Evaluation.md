@@ -29,7 +29,7 @@ The SUS is a quick usability evaluation by responding 10 item questionnaire with
 3. Neither Agree nor Disagree
 4. Agree
 5. Strongly Agree 
-![Imgur](https://i.imgur.com/DnhebBv.png)
+![Imgur](https://i.imgur.com/DnhebBv.png)<br>
 From the interview and SUS, we found that our project is easy to use, and most participants think it’s interesting. And based on some participants feedback, we will do some modification in the future:
 * Set modes for the different situation (Vibration mode in outside)
 * Let users set personal eating reminders
