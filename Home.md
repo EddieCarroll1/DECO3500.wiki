@@ -26,13 +26,3 @@ When the user is sitting at a restaurant, the dog could be placed on the table. 
 
 ###  Workflow
 ![Imgur](https://i.imgur.com/ciw7p5N.jpg)
-
-
-## Research
-https://github.com/EddieCarroll1/DECO3500/wiki/1_Research-and-insights
-
-## Summary
-https://github.com/EddieCarroll1/DECO3500/wiki/Summary-of-this-project
-
-## Personal Contribution
-https://github.com/EddieCarroll1/DECO3500/wiki/Personal-contribution
