@@ -1,15 +1,13 @@
 Method: interview, think aloud
 ## Testing agenda
 ### Tasks 
-* At home (as a stationary device)`br`
-Choose salad and juice for breakfast and put the dog on the table.
-Wait for the dog to do the photo recognition and then see how the dog reacts. (Colour change green, shake its tail and says one below sentence randomly:
-Healthy food, I like it!
-Terrific! You eat healthy today.
-I love what you eat, keep doing!
-…)
+* At home (as a stationary device)<br>
+Choose salad and juice for breakfast and put the dog on the table.<br>
+Wait for the dog to do the photo recognition and then see how the dog reacts.<br>
+(Colour change green, shake its tail and says one following sentence randomly: Healthy food, I like it!/ Terrific! You eat healthy today./ 
+I love what you eat, keep doing!/ …)
 Choose pizza and coke for dinner and put the dog on the table.
-Wait for the dog to do the photo recognition and then see how the dog reacts. (Colour change red, bark to the user and says one below sentence randomly:
+Wait for the dog to do the photo recognition and then see how the dog reacts. (Colour change red, bark to the user and says one following sentence randomly:
 Oh Junk food, I don’t like it.
 What you eat seems unhealthy!
 You should watch your diet darling.
