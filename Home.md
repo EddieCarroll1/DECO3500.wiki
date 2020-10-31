@@ -1,1 +1,1 @@
-# # ## ### Welcome to the Team Broccoli!
+## Welcome to the Team Broccoli!
