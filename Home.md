@@ -10,7 +10,7 @@ Health is essential to human beings, especially in today's society with lots of 
 
 ## Concept
 ![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/15y8r6g" data-context="false" ><a href="//imgur.com/a/15y8r6g"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
-After the first-round testing, we changed our initial design. What we are going to create this time is a physical device which could perform as a company and give reminders on users’ eating behavior. 
+After the first-round testing, we changed our initial design. What we are going to create this time is a physical device that could perform as a company and give reminders on users’ eating behavior. 
 
 This device is designed as a smart robot with a dog appearance.
 On its head, there will be a camera which is used for photo recognition function.
