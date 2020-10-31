@@ -29,7 +29,7 @@ When the user is sitting at a restaurant, the dog could be placed on the table. 
 
 
 ## Research
-https://github.com/EddieCarroll1/DECO3500/wiki/1_Research
+https://github.com/EddieCarroll1/DECO3500/wiki/1_Research-and-insights
 
 ## Summary
 https://github.com/EddieCarroll1/DECO3500/wiki/Summary-of-this-project
