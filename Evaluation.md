@@ -1,7 +1,7 @@
 ### Method: interview, think aloud
 ## Testing agenda
-### Tasks 
-* At home (as a stationary device)<br>
+##  Tasks 
+### At home (as a stationary device)<br>
 - Choose salad and juice for breakfast and put the dog on the table.<br>
 - Wait for the dog to do the photo recognition and then see how the dog reacts.<br>
 (Colour change green, shake its tail and says one following sentence randomly: Healthy food, I like it!/ Terrific! You eat healthy today./ 
@@ -9,7 +9,7 @@ I love what you eat, keep doing!/ ...)<br>
 - Choose pizza and coke for dinner and put the dog on the table.<br>
 - Wait for the dog to do the photo recognition and then see how the dog reacts.<br>
 (Colour change red, bark to the user and says one following sentence randomly: Oh Junk food, I don’t like it./ What you eat seems unhealthy!/ You should watch your diet darling/ ...)
-* At outside  (as a portable device)
+### At outside  (as a portable device)
 - Hang the dog on your bag and walk into a Mcdonald’s store.<br>
 (It vibrates to reminds you: Junk food is unhealthy to you, get out of here!/ ...)<br>
 - You come out of McDonald's and go to an Italian restaurant with it.<br>
