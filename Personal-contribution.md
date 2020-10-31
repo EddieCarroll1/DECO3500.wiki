@@ -5,4 +5,4 @@ Team Broccoli:
 | Danni Li   | Research      | 45008753    |
 | Eddie     | git diff       | 44806336      |
 | viki     | git diff       | 45037481      |
-| Zoey     | git diff       | 45480171      |
+| Zoey     | user testing and evaluation       | 45480171      |
