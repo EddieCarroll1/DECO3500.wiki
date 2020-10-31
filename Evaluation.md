@@ -1,5 +1,5 @@
 ### Method: interview, think aloud
-## Testing agenda
+#  Testing agenda
 ### Tasks 
 ### At home (as a stationary device)<br>
 - Choose salad and juice for breakfast and put the dog on the table.<br>
@@ -21,7 +21,7 @@ I love what you eat, keep doing!/ ...)<br>
 1. Do you have any problems when using it?<br>
 2. On the outside, do you prefer the sound of it loud or low?
 3. Do you have any suggestions?
-## Analyse
+#  Analyse
 ### System Usability Scale (SUS)
 The SUS is a quick usability evaluation by responding 10 item questionnaire with 5 response options: 
 1. Strongly Disagree
@@ -30,3 +30,7 @@ The SUS is a quick usability evaluation by responding 10 item questionnaire with
 4. Agree
 5. Strongly Agree 
 ![Imgur](https://i.imgur.com/DnhebBv.png)
+From the interview and SUS, we found that our project is easy to use, and most participants think it’s interesting. And based on some participants feedback, we will do some modification in the future:
+* Set modes for the different situation (Vibration mode in outside)
+* Let users set personal eating reminders
+* Count times of eating unhealthy food to allow users to eat it sometimes
