@@ -4,5 +4,5 @@ Team Broccoli:
 | :---         |     :---:      |          ---: |
 | Danni Li   | research / concept design / interview / persona   | 45008753    |
 | Eddie     | research / concept design / prototype development / pitch| 44806336      |
-| viki     | concept design / interview / video shooting/ testing / workflow | 45037481      |
-| Ziyi Xu     | concept design / interview / testing / evaluation / poster     | 45480171      |
+| viki     | concept design / interview / video / testing / workflow | 45037481      |
+| Ziyi Xu     | concept design / interview / video / testing and evaluation / poster     | 45480171      |
