@@ -1,7 +1,7 @@
 Method: interview, think aloud
 ## Testing agenda
 ### Tasks 
-* At home (as a stationary device)
+* At home (as a stationary device)`br`
 Choose salad and juice for breakfast and put the dog on the table.
 Wait for the dog to do the photo recognition and then see how the dog reacts. (Colour change green, shake its tail and says one below sentence randomly:
 Healthy food, I like it!
