@@ -27,3 +27,6 @@ When the user is sitting at a restaurant, the dog could be placed on the table. 
 
 ###  Workflow
 ![Imgur](https://i.imgur.com/ciw7p5N.jpg)
+
+### Persona
+![Imgur](https://i.imgur.com/y5GQNun.jpg)
