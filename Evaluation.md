@@ -1,6 +1,6 @@
 ### Method: interview, think aloud
 ## Testing agenda
-##  Tasks 
+### Tasks 
 ### At home (as a stationary device)<br>
 - Choose salad and juice for breakfast and put the dog on the table.<br>
 - Wait for the dog to do the photo recognition and then see how the dog reacts.<br>
