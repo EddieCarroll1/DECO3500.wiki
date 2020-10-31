@@ -29,3 +29,4 @@ The SUS is a quick usability evaluation by responding 10 item questionnaire with
 3. Neither Agree nor Disagree
 4. Agree
 5. Strongly Agree 
+![Imgur](https://i.imgur.com/zYafGU0.png)
