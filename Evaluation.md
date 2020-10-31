@@ -21,3 +21,11 @@ I love what you eat, keep doing!/ ...)<br>
 1. Do you have any problems when using it?<br>
 2. On the outside, do you prefer the sound of it loud or low?
 3. Do you have any suggestions?
+## Analyse
+### System Usability Scale (SUS)
+The SUS is a quick usability evaluation by responding 10 item questionnaire with 5 response options: 
+1: Strongly Disagree
+2: Disagree
+3: Neither Agree nor Disagree
+4: Agree
+5: Strongly Agree 
